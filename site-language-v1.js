@@ -7,13 +7,13 @@
     vi: { flag: '🇻🇳', name: 'Tiếng Việt', dir: 'vi' },
   };
   const navLabels = {
-    en: { format: 'Event format', home: 'Home', compare: 'Compare Apps', institute: 'Dating Institute', promoters: 'Promoters', app: 'Open App', menu: 'Menu' },
-    es: { format: 'Formato del evento', home: 'Inicio', compare: 'Comparar apps', institute: 'Instituto de Citas', promoters: 'Promotores', app: 'Abrir app', menu: 'Menú' },
+    en: { format: 'Event formats', home: 'Home', compare: 'Compare Apps', institute: 'Dating Institute', promoters: 'Promoters', app: 'Open App', menu: 'Menu' },
+    es: { format: 'Formatos de eventos', home: 'Inicio', compare: 'Comparar apps', institute: 'Instituto de Citas', promoters: 'Promotores', app: 'Abrir app', menu: 'Menú' },
     zh: { format: '活动形式', home: '首页', compare: '应用对比', institute: 'Dating Institute', promoters: '推广者', app: '打开应用', menu: '菜单' },
-    ar: { format: 'صيغة الفعالية', home: 'الرئيسية', compare: 'مقارنة التطبيقات', institute: 'معهد المواعدة', promoters: 'المروجون', app: 'افتح التطبيق', menu: 'القائمة' },
+    ar: { format: 'صيغ الفعاليات', home: 'الرئيسية', compare: 'مقارنة التطبيقات', institute: 'معهد المواعدة', promoters: 'المروجون', app: 'افتح التطبيق', menu: 'القائمة' },
     vi: { format: 'Hình thức sự kiện', home: 'Trang chủ', compare: 'So sánh ứng dụng', institute: 'Dating Institute', promoters: 'Người quảng bá', app: 'Mở ứng dụng', menu: 'Menu' },
   };
-  const translatedPages = new Set(['index.html', 'privacy.html', 'terms.html', 'promoters.html', 'peacock-dating.html']);
+  const translatedPages = new Set(['index.html', 'privacy.html', 'terms.html', 'promoters.html', 'peacock-dating.html', 'spotlight-dating.html']);
 
   function normalizePath(pathname) {
     let path = pathname.replace(/^\/+/, '');
@@ -135,7 +135,7 @@
     const label = labelsFor(lang);
     return [
       { key: 'home', label: label.home, href: localizedHref(lang, 'index.html', '', search), paths: ['index.html'] },
-      { key: 'format', label: label.format, href: localizedHref(lang, 'peacock-dating.html', '', search), paths: ['peacock-dating.html'] },
+      { key: 'format', label: label.format, href: localizedHref(lang, 'event-formats.html', '', search), paths: ['event-formats.html', 'spotlight-dating.html', 'speed-dating.html', 'social-meetup.html', 'peacock-dating.html'] },
       { key: 'compare', label: label.compare, href: localizedHref(lang, 'why-heartfull.html', '', search), paths: ['why-heartfull.html', 'compare/'] },
       { key: 'institute', label: label.institute, href: localizedHref(lang, 'dating-institute/index.html', '', search), paths: ['dating-institute/'] },
       { key: 'promoters', label: label.promoters, href: localizedHref(lang, 'promoters.html', '', search), paths: ['promoters.html'] },

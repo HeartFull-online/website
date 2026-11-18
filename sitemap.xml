@@ -679,33 +679,36 @@
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://about.heartfull.online/peacock-dating.html</loc>
+    <loc>https://about.heartfull.online/spotlight-dating.html</loc>
     <lastmod>2026-10-02</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://about.heartfull.online/es/peacock-dating.html</loc>
+    <loc>https://about.heartfull.online/es/spotlight-dating.html</loc>
     <lastmod>2026-10-02</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://about.heartfull.online/zh/peacock-dating.html</loc>
+    <loc>https://about.heartfull.online/zh/spotlight-dating.html</loc>
     <lastmod>2026-10-02</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://about.heartfull.online/ar/peacock-dating.html</loc>
+    <loc>https://about.heartfull.online/ar/spotlight-dating.html</loc>
     <lastmod>2026-10-02</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://about.heartfull.online/vi/peacock-dating.html</loc>
+    <loc>https://about.heartfull.online/vi/spotlight-dating.html</loc>
     <lastmod>2026-10-02</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
+  <url><loc>https://about.heartfull.online/event-formats.html</loc><lastmod>2026-11-18</lastmod></url>
+  <url><loc>https://about.heartfull.online/speed-dating.html</loc><lastmod>2026-11-18</lastmod></url>
+  <url><loc>https://about.heartfull.online/social-meetup.html</loc><lastmod>2026-11-18</lastmod></url>
 </urlset>

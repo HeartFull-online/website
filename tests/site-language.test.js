@@ -44,3 +44,13 @@ test('event format language links reach static translations and preserve context
     assert.ok(fs.existsSync(`${lang}/peacock-dating.html`));
   }
 });
+
+test('Spotlight links preserve the language, query and section after renaming', () => {
+  for (const lang of ['es', 'zh', 'ar', 'vi']) {
+    const page = normalizePath(`/${lang}/spotlight-dating`);
+    assert.equal(page, 'spotlight-dating.html');
+    assert.equal(localizedHref(lang, page, '#picks', '?source=app'),
+      `/${lang}/spotlight-dating.html?source=app#picks`);
+    assert.ok(fs.existsSync(`${lang}/spotlight-dating.html`));
+  }
+});

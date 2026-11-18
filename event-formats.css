@@ -1,0 +1,39 @@
+/* Event guides: warm HeartFull editorial layout, shared by legacy translations. */
+.formats { max-width:1120px; margin:0 auto; padding:56px 24px 72px; }
+.format-hero { max-width:840px; padding:24px 0 36px; }
+.format-hero h1 { font-family:'Fraunces',serif; font-size:clamp(2.5rem,6vw,4.6rem); line-height:1.08; letter-spacing:-.035em; white-space:pre-line; margin:16px 0 24px; }
+.eyebrow { color:#9c2941; font-size:.76rem; letter-spacing:.12em; font-weight:700; text-transform:uppercase; }
+.format-lead { font-size:clamp(1.15rem,2.5vw,1.4rem); line-height:1.65; color:#51453e; max-width:740px; }
+.format-status { color:#675951; border-left:3px solid #ff5870; padding:8px 16px; font-size:.95rem; line-height:1.6; margin:24px 0 0; }
+.format-cards { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:20px; margin:16px 0 48px; }
+.format-card,.format-mini { border:1px solid #e4ddd8; border-radius:18px; background:white; padding:26px; }
+.format-card { display:flex; flex-direction:column; gap:16px; color:#1e1916; text-decoration:none; transition:background .15s,border-color .15s; }
+.format-card:hover { background:#fff0f2; border-color:#bb5264; }
+.format-card h2 { font-size:1.9rem; line-height:1.15; margin:0; }
+.format-card p,.format-mini p { color:#675951; line-height:1.7; }
+.format-tag { font-size:.8rem; font-weight:600; color:#5c5149; }
+.read-more { color:#a6243e; font-weight:700; margin-top:auto; padding-top:8px; }
+.format-section { border-top:1px solid #e4ddd8; padding:36px 0 12px; }
+.format-section h2 { font-family:'Fraunces',serif; font-size:clamp(1.7rem,3vw,2.25rem); line-height:1.2; margin:0 0 22px; }
+.format-section h3 { font-family:'Fraunces',serif; font-size:1.4rem; margin:0 0 14px; }
+.format-section p { color:#51453e; line-height:1.8; margin:0 0 18px; max-width:860px; }
+.formats a:not(.format-card):not(.format-button),.article a { color:#a6243e; text-underline-offset:3px; }
+.format-table-wrap { overflow-x:auto; margin:16px 0 24px; border:1px solid #e4ddd8; border-radius:12px; background:white; }
+.format-table { border-collapse:collapse; width:100%; min-width:660px; text-align:left; }
+.format-table caption { text-align:left; padding:18px; font-weight:700; }
+.format-table th,.format-table td { padding:18px; border-top:1px solid #e4ddd8; vertical-align:top; line-height:1.6; font-size:.95rem; }
+.format-table thead { background:#f2edea; }
+.format-table th:first-child { min-width:150px; }
+.format-steps { counter-reset:step; list-style:none; padding:0; max-width:860px; }
+.format-steps li { counter-increment:step; position:relative; padding:0 0 24px 52px; line-height:1.8; color:#51453e; }
+.format-steps li::before { content:counter(step); position:absolute; left:0; top:0; width:32px; height:32px; display:grid; place-items:center; border-radius:50%; background:#ffe3e9; color:#8f1d2c; font-weight:700; }
+.format-cta { background:#f2edea; border-radius:18px; padding:32px; margin-top:36px; }
+.format-cta h2 { font-family:'Fraunces',serif; font-size:2rem; margin:0 0 16px; }
+.format-cta p { line-height:1.8; max-width:740px; margin-bottom:24px; color:#51453e; }
+.format-button { display:inline-block; background:#a6243e; color:white; padding:14px 22px; border-radius:10px; text-decoration:none; font-weight:700; line-height:1.5; }
+.format-button:hover { background:#8f1d2c; }
+.formats-footer { display:flex; flex-wrap:wrap; justify-content:center; gap:20px; padding:32px 24px; border-top:1px solid #e4ddd8; color:#675951; font-size:.9rem; }
+.formats-footer a { color:#a6243e; }
+a:focus-visible,.format-table-wrap:focus-visible { outline:3px solid #1e1916; outline-offset:4px; }
+@media(max-width:760px) { .format-cards { grid-template-columns:1fr; } .formats { padding:28px 20px 48px; } .format-card { padding:24px; } .format-hero { padding-top:8px; } .format-cta { padding:24px; } }
+@media(prefers-reduced-motion:reduce) { .format-card { transition:none; } }

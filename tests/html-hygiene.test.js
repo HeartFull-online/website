@@ -39,7 +39,7 @@ test('every page has a meta description', () => {
   }
 });
 
-test('every page has a canonical link to its own URL', () => {
+test('every page has its canonical URL, with renamed pages canonicalised to Spotlight', () => {
   const base = 'https://about.heartfull.online';
   for (const { file, html } of pages) {
     const match = html.match(/<link rel="canonical" href="([^"]+)"/);
@@ -48,7 +48,7 @@ test('every page has a canonical link to its own URL', () => {
     const expected = file === 'index.html'
       ? `${base}/`
       : file.endsWith('/index.html') ? `${base}/${file.slice(0, -'index.html'.length)}` : `${base}/${file}`;
-    assert.equal(match[1], expected, file);
+    assert.equal(match[1], expected.replace('/peacock-dating.html', '/spotlight-dating.html'), file);
   }
 });
 
